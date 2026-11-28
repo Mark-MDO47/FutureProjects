@@ -32,5 +32,6 @@ my future projects with minimal detail
 - Not sure if 31KHz actually repels mosquitos but worth a try
 
 ## Cheap Local AI
+[Top](#futureprojects "Top")<br>
 - **The Cheapest AI Computer You Can Buy Is a $150 Office PC.** by draftsheet
 - https://www.youtube.com/watch?v=h_tP9zbuS58
