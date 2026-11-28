@@ -30,3 +30,7 @@ my future projects with minimal detail
 - **Arduino Mosquito Repellent**
   - https://www.digikey.com/en/maker/projects/arduino-mosquito-repellent/25716cb072eb4d179eee46b967885b97
 - Not sure if 31KHz actually repels mosquitos but worth a try
+
+## Cheap Local AI
+- **The Cheapest AI Computer You Can Buy Is a $150 Office PC.** by draftsheet
+- https://www.youtube.com/watch?v=h_tP9zbuS58
