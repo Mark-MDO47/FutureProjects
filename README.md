@@ -6,6 +6,7 @@ my future projects with minimal detail
 * [Bluetooth Page-Turning Pedal](#bluetooth-page\-turning-pedal "Bluetooth Page-Turning Pedal")
 * [Temp/Humidity Master Screen](#temphumidity-master-screen "Temp/Humidity Master Screen")
 * [Arduino Mosquito Repellent](#arduino-mosquito-repellent "Arduino Mosquito Repellent")
+* [Cheap Local AI](#cheap-local-ai "Cheap Local AI")
 
 ## Bluetooth Page-Turning Pedal
 [Top](#futureprojects "Top")<br>
