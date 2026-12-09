@@ -19,6 +19,8 @@ my future projects with minimal detail
 [Top](#futureprojects "Top")<br>
 - **Comparison Guide: Temperature and Humidity Sensors for ESP32, RPi Pico and Similar Boards**
   - https://randomnerdtutorials.com/comparison-guide-temperature-humidity-sensors/
+- **Maybe using this MicroGUI**
+  - https://randomnerdtutorials.com/introducing-microgui/
 - **ESP32 with SHT41: Get Temperature and Humidity (Arduino IDE)**
   - https://randomnerdtutorials.com/esp32-sht41-temperature-humidity-arduino/
 - Place several remote SHT41 or SHT45 temp sensors with ESP32 & battery inside and outside
