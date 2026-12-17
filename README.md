@@ -23,6 +23,8 @@ my future projects with minimal detail
   - https://randomnerdtutorials.com/introducing-microgui/
 - **ESP32 with SHT41: Get Temperature and Humidity (Arduino IDE)**
   - https://randomnerdtutorials.com/esp32-sht41-temperature-humidity-arduino/
+- **ESP-IDF: ESP32 Deep Sleep and Wakeup Sources**
+  - https://randomnerdtutorials.com/esp-idf-esp32-deep-sleep-wake-up-sources/
 - Place several remote SHT41 or SHT45 temp sensors with ESP32 & battery inside and outside
 - "Cheap Yellow Display" with ESP32 inside to display results
 - If needed, in-between ESP-32 to pass along information to display
